@@ -2,8 +2,6 @@
 
 ## Bienvenida
 
-[Presentación](https://workshop2020.netlify.app/#1)
-
 ## Instrucciones para la participación
 
 1. Se solicita prestar atención a su audio por streaming. Evitar prender su micrófono.
