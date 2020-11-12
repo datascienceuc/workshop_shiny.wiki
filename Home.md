@@ -2,6 +2,8 @@
 
 ## Bienvenida
 
+[Presentación](https://drive.google.com/file/d/1LW92eqX9plQXCE6os2YJk-USgQuhlv3o/view?usp=sharing)
+
 ## Instrucciones para la participación
 
 1. Se solicita prestar atención a su audio por streaming. Evitar prender su micrófono.
