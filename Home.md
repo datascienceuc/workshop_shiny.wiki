@@ -18,8 +18,6 @@ En la consola de `R Studio` tendrá que escribir las siguiente línea de código
 
 > **install.packages('shiny', repos='http://cran.rstudio.com/') (otra opción)**
 
-En caso de presentar algún problema en su computador, puede instalar de forma individual cada uno de los paquetes.
-
 ![Alt Text](https://media.giphy.com/media/8ANczJHIUEvhcV0jAC/giphy.gif)
 
 ## Organizan:
