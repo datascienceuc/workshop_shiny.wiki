@@ -3,6 +3,7 @@
 ## Bienvenida
 
 [PARTE I](https://drive.google.com/file/d/1LW92eqX9plQXCE6os2YJk-USgQuhlv3o/view?usp=sharing)
+
 [PARTE II](https://drive.google.com/file/d/1gbrK1U_gOK0hhvMO6GT04Z_KZ83QmSMP/view?usp=sharing)
 
 ## Instrucciones para la participación
