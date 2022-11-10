@@ -1,5 +1,3 @@
-# Workshop Reportes Dinámicos con Shiny
-
 ## Bienvenida
 
 [PRESENTACIÓN PARTE I](https://drive.google.com/file/d/1LW92eqX9plQXCE6os2YJk-USgQuhlv3o/view?usp=sharing)
